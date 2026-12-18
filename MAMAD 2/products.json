@@ -1,0 +1,800 @@
+[
+{
+  "model": "site_man.stock",
+  "pk": 58,
+  "fields": {
+    "name": "پی اس فایو کپی خور تا ورژن 13.60",
+    "price": 5000000,
+    "stock": 0,
+    "date": "2026-12-08T19:57:51.367Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "کپی خور پی اس وایتا ورژن 13-60 با روشهای نوین."
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 59,
+  "fields": {
+    "name": "کپی خور پی اس فایو تا ورژن 12/40",
+    "price": 4500000,
+    "stock": 0,
+    "date": "2026-12-18T15:23:23.947Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "تا ورژن 13-60 با روشهای نوین."
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 60,
+  "fields": {
+    "name": "game installer",
+    "price": 350000,
+    "stock": 0,
+    "date": "2026-12-17T18:55:20.976Z",
+    "image": "products/demo_product_65.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "ba dard nakhor"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 62,
+  "fields": {
+    "name": "1231231231",
+    "price": 23123,
+    "stock": 120,
+    "date": "2026-12-09T08:27:25.270Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "123"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 64,
+  "fields": {
+    "name": "123",
+    "price": 123,
+    "stock": 123,
+    "date": "2026-12-09T08:27:51.237Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "123"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 65,
+  "fields": {
+    "name": "PlayStation 5 Slim",
+    "price": 32000000,
+    "stock": 12,
+    "date": "2026-12-17T18:08:36.755Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Sony PS5 Slim Console"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 66,
+  "fields": {
+    "name": "PlayStation 5 Digital",
+    "price": 29000000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:36.787Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS5 Digital Edition"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 67,
+  "fields": {
+    "name": "PlayStation 5 Pro",
+    "price": 45000000,
+    "stock": 5,
+    "date": "2026-12-17T18:08:36.799Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Sony PS5 Pro Console"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 68,
+  "fields": {
+    "name": "PlayStation 4 Pro",
+    "price": 18000000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:36.811Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS4 Pro Console"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 69,
+  "fields": {
+    "name": "PlayStation 4 Slim",
+    "price": 14000000,
+    "stock": 15,
+    "date": "2026-12-17T18:08:36.825Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS4 Slim Console"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 70,
+  "fields": {
+    "name": "Xbox Series X",
+    "price": 35000000,
+    "stock": 7,
+    "date": "2026-12-17T18:08:36.836Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Microsoft Xbox Series X"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 71,
+  "fields": {
+    "name": "Xbox Series S",
+    "price": 19000000,
+    "stock": 9,
+    "date": "2026-12-17T18:08:36.849Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Microsoft Xbox Series S"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 72,
+  "fields": {
+    "name": "Nintendo Switch OLED",
+    "price": 22000000,
+    "stock": 6,
+    "date": "2026-12-17T18:08:36.860Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Nintendo Switch OLED"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 73,
+  "fields": {
+    "name": "Nintendo Switch Lite",
+    "price": 14000000,
+    "stock": 11,
+    "date": "2026-12-17T18:08:36.872Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Nintendo Switch Lite"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 74,
+  "fields": {
+    "name": "Steam Deck OLED",
+    "price": 42000000,
+    "stock": 4,
+    "date": "2026-12-17T18:08:36.884Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Portable Gaming Console"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 75,
+  "fields": {
+    "name": "DualSense White",
+    "price": 3500000,
+    "stock": 20,
+    "date": "2026-12-17T18:08:36.895Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS5 Wireless Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 76,
+  "fields": {
+    "name": "DualSense Black",
+    "price": 3700000,
+    "stock": 18,
+    "date": "2026-12-17T18:08:36.907Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Black PS5 Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 77,
+  "fields": {
+    "name": "DualSense Red",
+    "price": 3900000,
+    "stock": 12,
+    "date": "2026-12-17T18:08:36.919Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Red PS5 Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 78,
+  "fields": {
+    "name": "DualSense Blue",
+    "price": 3900000,
+    "stock": 14,
+    "date": "2026-12-17T18:08:36.931Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Blue PS5 Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 79,
+  "fields": {
+    "name": "DualShock 4 Black",
+    "price": 2200000,
+    "stock": 25,
+    "date": "2026-12-17T18:08:36.943Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS4 Wireless Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 80,
+  "fields": {
+    "name": "DualShock 4 Blue",
+    "price": 2300000,
+    "stock": 15,
+    "date": "2026-12-17T18:08:36.955Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Blue PS4 Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 81,
+  "fields": {
+    "name": "Xbox Wireless Controller",
+    "price": 3200000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:36.968Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Xbox Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 82,
+  "fields": {
+    "name": "Xbox Elite Controller",
+    "price": 8500000,
+    "stock": 5,
+    "date": "2026-12-17T18:08:36.979Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Xbox Elite Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 83,
+  "fields": {
+    "name": "Nintendo Pro Controller",
+    "price": 4500000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:36.991Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Nintendo Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 84,
+  "fields": {
+    "name": "Gaming Controller RGB",
+    "price": 1800000,
+    "stock": 20,
+    "date": "2026-12-17T18:08:37.004Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "RGB Gaming Controller"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 85,
+  "fields": {
+    "name": "HyperX Cloud II",
+    "price": 5500000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:37.016Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 86,
+  "fields": {
+    "name": "HyperX Cloud Alpha",
+    "price": 6500000,
+    "stock": 7,
+    "date": "2026-12-17T18:08:37.029Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Professional Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 87,
+  "fields": {
+    "name": "Razer BlackShark V2",
+    "price": 7000000,
+    "stock": 6,
+    "date": "2026-12-17T18:08:37.041Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Razer Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 88,
+  "fields": {
+    "name": "Logitech G733",
+    "price": 8500000,
+    "stock": 5,
+    "date": "2026-12-17T18:08:37.052Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Wireless Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 89,
+  "fields": {
+    "name": "SteelSeries Arctis 7",
+    "price": 9000000,
+    "stock": 4,
+    "date": "2026-12-17T18:08:37.064Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Wireless Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 90,
+  "fields": {
+    "name": "Sony Pulse 3D",
+    "price": 4800000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:37.076Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS5 Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 91,
+  "fields": {
+    "name": "Razer Kraken",
+    "price": 4200000,
+    "stock": 9,
+    "date": "2026-12-17T18:08:37.089Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 92,
+  "fields": {
+    "name": "Corsair HS80",
+    "price": 7500000,
+    "stock": 5,
+    "date": "2026-12-17T18:08:37.100Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Corsair Wireless Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 93,
+  "fields": {
+    "name": "JBL Quantum 400",
+    "price": 3800000,
+    "stock": 12,
+    "date": "2026-12-17T18:08:37.112Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "JBL Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 94,
+  "fields": {
+    "name": "Logitech G435",
+    "price": 3500000,
+    "stock": 15,
+    "date": "2026-12-17T18:08:37.125Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Lightweight Gaming Headset"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 95,
+  "fields": {
+    "name": "Spider-Man 2 PS5",
+    "price": 3200000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:37.141Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Marvel Spider-Man 2"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 96,
+  "fields": {
+    "name": "God of War Ragnarok",
+    "price": 2800000,
+    "stock": 12,
+    "date": "2026-12-17T18:08:37.153Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "God of War Ragnarok"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 97,
+  "fields": {
+    "name": "The Last of Us Part II",
+    "price": 2500000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:37.166Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "The Last of Us Part II"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 98,
+  "fields": {
+    "name": "Gran Turismo 7",
+    "price": 2700000,
+    "stock": 7,
+    "date": "2026-12-17T18:08:37.177Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Racing Simulator"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 99,
+  "fields": {
+    "name": "Horizon Forbidden West",
+    "price": 2600000,
+    "stock": 9,
+    "date": "2026-12-17T18:08:37.191Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Horizon Forbidden West"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 100,
+  "fields": {
+    "name": "Ghost of Tsushima",
+    "price": 2400000,
+    "stock": 11,
+    "date": "2026-12-17T18:08:37.204Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Ghost of Tsushima"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 101,
+  "fields": {
+    "name": "Elden Ring",
+    "price": 2900000,
+    "stock": 6,
+    "date": "2026-12-17T18:08:37.216Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Elden Ring Game"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 102,
+  "fields": {
+    "name": "Mortal Kombat 1",
+    "price": 2500000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:37.227Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Mortal Kombat 1"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 103,
+  "fields": {
+    "name": "Resident Evil 4",
+    "price": 2600000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:37.239Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Resident Evil 4 Remake"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 104,
+  "fields": {
+    "name": "GTA V",
+    "price": 1800000,
+    "stock": 15,
+    "date": "2026-12-17T18:08:37.251Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Grand Theft Auto V"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 105,
+  "fields": {
+    "name": "Gaming Monitor 27 Inch",
+    "price": 18000000,
+    "stock": 5,
+    "date": "2026-12-17T18:08:37.263Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "27 Inch Gaming Monitor"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 106,
+  "fields": {
+    "name": "Gaming Monitor 32 Inch",
+    "price": 25000000,
+    "stock": 4,
+    "date": "2026-12-17T18:08:37.276Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "32 Inch Gaming Monitor"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 107,
+  "fields": {
+    "name": "Gaming Keyboard RGB",
+    "price": 4500000,
+    "stock": 10,
+    "date": "2026-12-17T18:08:37.288Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "RGB Mechanical Keyboard"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 108,
+  "fields": {
+    "name": "Gaming Mouse RGB",
+    "price": 2200000,
+    "stock": 15,
+    "date": "2026-12-17T18:08:37.301Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "RGB Gaming Mouse"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 109,
+  "fields": {
+    "name": "Gaming Mouse Pad XL",
+    "price": 900000,
+    "stock": 20,
+    "date": "2026-12-17T18:08:37.313Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Large Gaming Mouse Pad"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 110,
+  "fields": {
+    "name": "PS5 Cooling Stand",
+    "price": 1800000,
+    "stock": 12,
+    "date": "2026-12-17T18:08:37.324Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "PS5 Cooling Stand"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 111,
+  "fields": {
+    "name": "PS5 Charging Station",
+    "price": 1500000,
+    "stock": 14,
+    "date": "2026-12-17T18:08:37.337Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "DualSense Charging Station"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 112,
+  "fields": {
+    "name": "Gaming Chair",
+    "price": 12000000,
+    "stock": 4,
+    "date": "2026-12-17T18:08:37.349Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Ergonomic Gaming Chair"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 113,
+  "fields": {
+    "name": "External SSD 1TB",
+    "price": 7500000,
+    "stock": 8,
+    "date": "2026-12-17T18:08:37.362Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Portable SSD 1TB"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 114,
+  "fields": {
+    "name": "Gaming Desk",
+    "price": 9500000,
+    "stock": 3,
+    "date": "2026-12-17T18:08:37.374Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": false,
+    "discription": "Professional Gaming Desk"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 115,
+  "fields": {
+    "name": "شششش",
+    "price": 2222,
+    "stock": 2222,
+    "date": "2026-12-18T15:23:07.769Z",
+    "image": "models.products/images.png",
+    "status": "1",
+    "Discount": true,
+    "discription": "22112211"
+  }
+},
+{
+  "model": "site_man.stock",
+  "pk": 116,
+  "fields": {
+    "name": "123",
+    "price": 123,
+    "stock": 123,
+    "date": "2026-12-18T15:36:41.024Z",
+    "image": "products/OIP.jpg",
+    "status": "1",
+    "Discount": true,
+    "discription": "123"
+  }
+}
+]
