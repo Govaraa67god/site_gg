@@ -1,0 +1,72 @@
+{% load static %}
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
+    <div class="container-fluid">
+
+        <!-- BRAND -->
+
+        <a class="navbar-brand d-flex align-items-center gap-2"
+           href="{% url 'products' %}">
+
+            <i class="fa-solid fa-cube"></i>
+
+            <span>Jailbroken Consoles</span>
+
+        </a>
+
+        <button id="menu-btn" class="menu-btn">☰</button>
+
+        <!-- MOBILE BUTTON -->
+
+        <button class="navbar-toggler custom-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="navbarSupportedContent">
+
+            <!-- SEARCH -->
+
+            <form class="d-flex align-items-center nav-search"
+                  role="search"
+                  action="{% url 'Search' %}"
+                  method="get">
+
+                <input class="form-control"
+                       type="search"
+                       name="q"
+                       placeholder="Search products..."
+                       aria-label="Search">
+
+                <button class="search-button"
+                        type="submit">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </form>
+
+            <!-- LOGO IMAGE -->
+
+            <img src="/media/products/logo.jpg"
+                 alt="Resource Logo"
+                 class="nav-logo">
+
+        </div>
+
+    </div>
+
+</nav>

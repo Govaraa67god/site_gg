@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% include 'nav.html' %}
+
+
+
+<form class="delete-confirm-form" action="{% url 'delete' delete.pk %}" method="post">
+
+    <h1>🛑⚠️ آیا از حذف این کالا مطمئن هستید؟</h1>
+
+    <hr>
+    <hr>
+
+    {% csrf_token %}
+
+    <button type="submit" class="btn btn-danger">
+        حذف محصول
+    </button>
+
+    <a href="{% url 'products' %}" class="btn btn-primary">
+        بازگشت
+    </a>
+
+</form>
+
+{% endblock %}
+

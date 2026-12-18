@@ -1,0 +1,151 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ثبت نام</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    
+
+    <link rel="stylesheet" href="{% static 'css.css' %}">
+</head>
+
+<body>\n<div class="project-floating-icons" aria-hidden="true">
+    <i class="fa-solid fa-code float-code"></i>
+    <i class="fa-solid fa-gamepad float-game"></i>
+    <i class="fa-solid fa-microchip float-chip"></i>
+    <i class="fa-solid fa-cube float-cube"></i>
+    <i class="fa-solid fa-rocket float-rocket"></i>
+    <i class="fa-solid fa-ghost float-ghost"></i>
+</div>
+
+    <!-- Background Icons -->
+
+    <i class="fa-solid fa-code floating-icon icon1"></i>
+    <i class="fa-solid fa-gamepad floating-icon icon2"></i>
+    <i class="fa-solid fa-microchip floating-icon icon3"></i>
+
+
+    <div class="register-container">
+
+        <!-- Logo -->
+
+        <div class="logo">
+            <i class="fa-solid fa-user-astronaut"></i>
+        </div>
+
+        <h2>ایجاد حساب کاربری</h2>
+
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+
+            <!-- General Errors -->
+
+            {% if form.non_field_errors %}
+
+                <div class="error-box">
+
+                    {% for error in form.non_field_errors %}
+                        <p>{{ error }}</p>
+                    {% endfor %}
+
+                </div>
+
+            {% endif %}
+
+
+            <!-- Username -->
+
+            <p>
+
+                <label for="{{ form.username.id_for_label }}">
+                    نام کاربری
+                </label>
+
+                {{ form.username }}
+
+                {% for error in form.username.errors %}
+                    <ul class="errorlist">
+                        <li>{{ error }}</li>
+                    </ul>
+                {% endfor %}
+
+            </p>
+
+
+            <!-- Password 1 -->
+
+            <p>
+
+                <label for="{{ form.password1.id_for_label }}">
+                    رمز عبور
+                </label>
+
+                {{ form.password1 }}
+
+                {% for error in form.password1.errors %}
+                    <ul class="errorlist">
+                        <li>{{ error }}</li>
+                    </ul>
+                {% endfor %}
+
+            </p>
+
+
+            <!-- Password 2 -->
+
+            <p>
+
+                <label for="{{ form.password2.id_for_label }}">
+                    تکرار رمز عبور
+                </label>
+
+                {{ form.password2 }}
+
+                {% for error in form.password2.errors %}
+                    <ul class="errorlist">
+                        <li>{{ error }}</li>
+                    </ul>
+                {% endfor %}
+
+            </p>
+
+
+            <!-- Submit Button -->
+
+            <button type="submit">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                ثبت نام
+
+            </button>
+
+        </form>
+
+
+        <!-- Login Link -->
+
+        <div class="login-link">
+
+            قبلاً حساب ساخته‌ای؟
+
+            <a href="{% url 'login' %}">
+                وارد شو
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+{% include 'nav.html' %}
+
+<!-- PRODUCT DETAIL -->
+
+<div class="product-detail">
+
+    <div class="product-detail-image">
+
+        {% if product.image %}
+
+            <img src="{{ product.image.url }}" alt="{{ product.name }}">
+
+        {% else %}
+
+            <div class="no-product-image">
+                تصویری برای این محصول وجود ندارد
+            </div>
+
+        {% endif %}
+
+    </div>
+
+
+    <div class="product-detail-info">
+
+        <h1>{{ product.name }}</h1>
+
+        <div class="product-line"></div>
+
+        <p class="product-description">
+            {{ product.discription }}
+        </p>
+
+        <div class="product-status">
+
+            {% if product.status == '1' %}
+                <span>● موجود</span>
+            {% else %}
+                <span>● ناموجود</span>
+            {% endif %}
+
+        </div>
+
+        <div class="product-price-box">
+
+            <span class="price-title">قیمت</span>
+
+            <div class="product-price">
+                {{ product.price }}
+                <span>تومان</span>
+            </div>
+
+            {% if product.status == '1' %}
+
+                <a href="{% url 'add_to_cart' product.id %}"
+                   class="buy-button">
+                    افزودن به سبد خرید
+                </a>
+
+            {% else %}
+
+                <button class="buy-button" disabled>
+                    محصول ناموجود است
+                </button>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- RELATED PRODUCTS -->
+
+<section class="related-products">
+
+    <div class="related-header">
+
+        <div>
+
+            <span class="related-subtitle">
+                DISCOVER MORE
+            </span>
+
+            <h2>محصولات دیگر فروشگاه</h2>
+
+            <p>محصولات دیگر را هم بررسی کن!</p>
+
+        </div>
+
+        <div class="slider-buttons">
+
+            <button class="slider-btn"
+                    onclick="moveSlider(-1)"
+                    aria-label="محصولات قبلی">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+            <button class="slider-btn"
+                    onclick="moveSlider(1)"
+                    aria-label="محصولات بعدی">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="products-slider" id="productsSlider">
+
+        {% for i in products %}
+
+            <a href="{% url 'product_detail' i.pk %}"
+               class="related-card">
+
+                <div class="related-image">
+
+                    {% if i.image %}
+
+                        <img src="{{ i.image.url }}" alt="{{ i.name }}">
+
+                    {% else %}
+
+                        <div class="no-product-image">
+                            No Image
+                        </div>
+
+                    {% endif %}
+
+                </div>
+
+                <div class="related-card-body">
+
+                    <h3>{{ i.name }}</h3>
+
+                    <p>
+                        {{ i.discription|truncatechars:65 }}
+                    </p>
+
+                    <div class="related-price">
+                        {{ i.price }}
+                        <span>تومان</span>
+                    </div>
+
+                    <div class="related-view">
+
+                        مشاهده محصول
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        {% empty %}
+
+            <p class="empty-products">
+                محصول دیگری برای نمایش وجود ندارد.
+            </p>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+<script>
+
+function moveSlider(direction) {
+
+    const slider = document.getElementById("productsSlider");
+
+    slider.scrollBy({
+        left: direction * slider.clientWidth * 0.75,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+<div class="product-rating">
+
+    {% if total_reviews > 0 %}
+
+        <span class="rating-number">
+            {{ average_rating|floatformat:1 }}
+        </span>
+
+        <span class="rating-star">★</span>
+
+        <span class="rating-count">
+            ({{ total_reviews }} نظر)
+        </span>
+
+    {% else %}
+
+        <span class="rating-count">
+            هنوز امتیازی ثبت نشده است.
+        </span>
+
+    {% endif %}
+
+</div>
+
+<div class="reviews-section">
+
+    <h3 class="reviews-title">نظرات کاربران</h3>
+
+    {% for review in product.reviews.all %}
+
+        <div class="review-card">
+
+            <div class="review-header">
+                <h5 class="review-username">
+                    {{ review.user.username }}
+                </h5>
+
+                <span class="review-date">
+                    {{ review.created_at|date:"M d, Y" }}
+                </span>
+            </div>
+
+            <div class="stars">
+                {% for i in "12345" %}
+                    {% if forloop.counter <= review.rating %}
+                        <span class="star active">★</span>
+                    {% else %}
+                        <span class="star">★</span>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <p class="review-comment">
+                {{ review.comment }}
+            </p>
+
+        </div>
+
+    {% empty %}
+        <p class="no-reviews">هنوز نظری ثبت نشده است.</p>
+    {% endfor %}
+
+    <a class="review-button" href="{% url 'add_review' product.id %}">
+        ثبت یا ویرایش نظر
+    </a>
+
+</div>
+
+{% endblock %}

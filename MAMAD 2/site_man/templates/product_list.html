@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block css %}
+    <link rel="stylesheet" href="{% static 'css.css' %}">
+{% endblock %}
+
+
+
+
+{% block content %}
+    {% include 'nav.html' %}
+
+
+    {% if messages %}
+        <ul class="message">
+            {% for message in messages %}
+                <div class="{{ message.tags }}" role="alert">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+    <hr>
+
+        {% for i in products %}
+        
+                <div class="card" class="card product-card">  
+                    <img src="{{ i.image.url }}">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ i.name }}</h5>
+                            <p class="card-text description-limit">{{ i.discription }}</p>
+                            <p class="card-text product-card-price">{{ i.price }}</p>
+                            <a href="{% url 'product_detail' i.pk %}" class="btn btn-primary">See</a>
+                            <a href="{% url 'add_to_cart' i.id %}" class="btn btn-neon-cart">
+                                add to cart
+                            </a>
+
+                    </div>
+                </div>
+
+            </div>
+        {% endfor %}
+        
+
+        
+
+            
+            
+{% endblock %}
+
+{% block title %}
+
+Home
+
+{% endblock %}
+

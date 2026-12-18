@@ -1,0 +1,29 @@
+
+          '''  {% if i.Discount %} 
+
+                    <h3 style="color:red">{{ i.name }}</h3>
+
+            {% else %} 
+
+            <h3>{{ i.name }}</h3>
+
+            {% endif %}
+
+            {% if i.status == '1' %}
+
+            <p style="color:rgb(0, 255, 102)">{{ i.price }}</p>
+
+            <hr>
+
+            {% else %} 
+
+            <p>{{ i.price }}</p> 
+            <hr>
+
+            {% endif %} 
+
+            {% empty %}
+
+            <p>no products found</p>
+
+            {% endfor %} 
